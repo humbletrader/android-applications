@@ -119,4 +119,6 @@ Wikipedia Beta - Wikipedia app
 
 YAATA - My personal favorite SMS app - probably more customization options than any other. I was a Textra user for years, and while I still think that's an excellent app, it has been replaced as my #1 SMS by this one..!
 
+yoio - Brazilian open-source Android chatbot (MIT) that learns from conversation with its rule-based YIO-3 engine, with no AI or language model. [Website](https://yoio.is-a.bot) / [Source](https://github.com/bitchballout/yoio-bot)
+
 Yuzu Browser - My main browser. By now I'm sure you know I love customization - the more options, the better. It's lightweight, pretty fast & it is by far and without a doubt the most customizable browser available. In fact, it's probably one of the most customizable apps available in any category.
